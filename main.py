@@ -8,7 +8,7 @@ A=[0]*32;W=[0]*32
 for q in range(32):
  r=q//4;f=(q%4)*2+r%2
  A[q]=(0,0,3,5,8,12,18,0)[r]+(3 if 2<=r<=5 and 2<=f<=5 else 0)-(f in(0,7))+(8 if r==0 and f in(2,6) else 4 if r==0 and f==4 else 0)
- W[q]=3*(min(f,7-f)+min(r,7-r))-6
+ W[q]=4*(min(f,7-f)+min(r,7-r))-6
  for d,(a,b) in enumerate(((1,-1),(1,1),(-1,-1),(-1,1))):
   x,y=r+a,f+b
   if 0<=x<8 and 0<=y<8:S[q][d]=x*4+y//2
