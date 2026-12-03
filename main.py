@@ -45,9 +45,9 @@ def gn(bd,s):
 def vl(bd):
  m=0;p=0;n=0
  for q,x in enumerate(bd):
-  if x==1:m+=100;p+=A[q];n+=1
+  if x==1:m+=100;p+=A[q]+8*(q<4);n+=1
   elif x==2:m+=320;p+=W[q];n+=1
-  elif x==-1:m-=100;p-=A[31-q];n+=1
+  elif x==-1:m-=100;p-=A[31-q]+8*(q>27);n+=1
   elif x==-2:m-=320;p-=W[31-q];n+=1
  return m+p+m*(24-n)//96
 N=[0];L=10000;T={};K=[None]*64;H=[0]*2048
