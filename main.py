@@ -89,6 +89,8 @@ def ab(bd,s,d,a,e,pl,q):
  T[k]=(d,v,1 if v>a0 and v<e else 2 if v>=e else 3,be)
  return v
 def go(bd,s,q):
+ global L
+ L=16000 if sum(1 for x in bd if x)<=12 else 10000
  mv=gn(bd,s)
  if len(mv)<2:return mv[0]
  bm=mv[0]
